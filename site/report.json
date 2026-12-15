@@ -1,13 +1,10 @@
 [
   {
     "location": "Oceanside",
-    "captured_at": "2026-12-14T06:34:54.000Z",
+    "captured_at": "2026-12-15T12:52:11.000Z",
     "reported_date": null,
-    "surf_ft": [
-      3,
-      4
-    ],
-    "transcript": "Hello, and thank you for calling the information line for the lifeguard division for the city of Oceanside. Please choose from the following options for our weather and surf report, please press 1. Good morning. Following Oceanside Surf report was recorded on Sunday, the thirteenth at 07:40AM. Under blue skies, three to four foot west swell with fair shape. Water temp, 70 degrees. There's 15 mile per hour wind blowing out of the East Northeast. Today's tides include a high of 5.1 feet at 10:28AM. That's gonna fall to a low of 0.1 feet at 6PM. If If you'd like any further information regarding the lifestyle lifeguard service, please dial (760) 435-4018. Thanks. Have a great day. No one is available to take your call. Thank you for calling. Goodbye.",
+    "surf_ft": null,
+    "transcript": "Hello, and thank you for calling the information line for the lifeguard division for the city of Oceanside. Please choose from the following options for our weather and surf report, please press 1. Good morning. Following surf report is recorded on Monday, the fourteenth at 08:15AM. Under blue skies, two to three foot southwest west west combo with Port Of Fair Shape. Water temp, 70 degrees. There's nine mile power wind blowing out of the East Northeast, and today's tides include a high of 4.7 feet at 11:08AM. That's gonna fall to a low of 0.3 feet at 06:47PM. If you'd like any further information on the HSA lifeguard service, please dial (760) 435-4018. Thank you. Have a great day. No one is available to take your call. Thank you for calling. Goodbye.",
     "source_phone": "+17604354020",
     "transcription_provider": "Deepgram nova-3",
     "reported_date_year_inferred": false
