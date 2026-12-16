@@ -1,21 +1,28 @@
 [
   {
     "location": "Oceanside",
-    "captured_at": "2026-12-15T12:52:11.000Z",
+    "captured_at": "2026-12-16T07:43:50.000Z",
     "reported_date": null,
-    "surf_ft": null,
-    "transcript": "Hello, and thank you for calling the information line for the lifeguard division for the city of Oceanside. Please choose from the following options for our weather and surf report, please press 1. Good morning. Following surf report is recorded on Monday, the fourteenth at 08:15AM. Under blue skies, two to three foot southwest west west combo with Port Of Fair Shape. Water temp, 70 degrees. There's nine mile power wind blowing out of the East Northeast, and today's tides include a high of 4.7 feet at 11:08AM. That's gonna fall to a low of 0.3 feet at 06:47PM. If you'd like any further information on the HSA lifeguard service, please dial (760) 435-4018. Thank you. Have a great day. No one is available to take your call. Thank you for calling. Goodbye.",
+    "surf_ft": [
+      1,
+      3
+    ],
+    "transcript": "Hello, and thank you for calling the information line for the lifeguard division for the city of Oceanside. Please choose from the following options for our weather and surf report. Please press Good morning. Following Ocean Side surf report was recorded on Tuesday, the fifteenth at 08:20AM. Under blue skies, one to three foot southwest swell with porta fair shape. Water temp, 70 degrees. Nine mile per hour wind blowing out of the East Northeast, and today's tides include a low of 2.8 feet at 06:31AM, rising to a high of 4.1 feet at 11:58PM. Excuse me. 11:58AM. If you would like further information on the inside lifeguard service, please dial (760) 435-4018. Thank you, and have a safe day. No one is available to take your call. Thank you for calling. Goodbye.",
     "source_phone": "+17604354020",
     "transcription_provider": "Deepgram nova-3",
     "reported_date_year_inferred": false
   },
   {
     "location": "Del Mar",
-    "source_phone": "+18582598208",
-    "captured_at": null,
+    "captured_at": "2026-12-16T07:43:56.000Z",
     "reported_date": null,
-    "surf_ft": null,
-    "transcript": null,
-    "issue": "No usable Del Mar report: the recording may contain only the phone menu."
+    "surf_ft": [
+      1,
+      3
+    ],
+    "transcript": "Good morning. This is Adelmar Beach and Surf Report for Tuesday, 12/15/2026, 08:37AM. Skies are clear. Visibility is 10 miles. Air temperature, the high is 75 degrees today. Water temperature, 71 degrees knots. Wind speed, three knots out of the Northeast. Surf height is one to three feet, bare form at eighteen seconds with a southwest direction at 247 degrees. Today's high tide is 11:59AM, 4.1 feet. The low tide is 07:31PM, 0.7 feet. Rip current strength is weak today. For any questions, please contact the Delmar Lifeguards and always swim in front of an open lifeguard tower. Thank you. Have a good day. The voice messaging service has not detected a message. Please start recording your message after the tone. The voice messaging service has not detected a message. Please start recording your message after the tone. This operation cannot be completed at this time. Please hang up and try again later.",
+    "source_phone": "+18582598208",
+    "transcription_provider": "Deepgram nova-3",
+    "reported_date_year_inferred": false
   }
 ]
