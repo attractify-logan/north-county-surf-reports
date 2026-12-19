@@ -1,23 +1,26 @@
 [
   {
     "location": "Oceanside",
-    "captured_at": "2026-12-18T20:39:09.000Z",
-    "reported_date": "2026-12-18",
-    "surf_ft": null,
-    "transcript": "Hello, and thank you for calling the information line for the lifeguard division for the city of Oceanside. Please choose from the following options for our weather and surf report, please press 1. Good morning. The following Oceanside surf report was recorded on Friday, December 18 at 08:36AM. Under sunny skies, there is a four foot west southwest swell with fair shape. Water temperature is 70 degrees, and there is a two mile per hour wind blowing out of the East Northeast. Today's tides include a low of 1.4 at 11:08AM, rising to a high of 2.9 at 04:40PM. If you'd like any further information on the Oceanside lifeguard service, please dial 435-4018. Thank you, and have a safe day. No one is available to take your call. Thank you for calling. Goodbye.",
+    "captured_at": "2026-12-19T19:54:08.000Z",
+    "reported_date": "2026-12-19",
+    "surf_ft": [
+      5,
+      7
+    ],
+    "transcript": "Hello, and thank you for calling the information line for the lifeguard division for the city of Oceanside. Please choose from the following options for our weather and surf report, please press 1. Good morning. The following Oyster side surf report was recorded on Saturday, December 19 at 8AM. Under sunny skies, there's a five to seven foot southwest swell with fairly good shape. Water temperature is 70 degrees, and there's a five mile per hour wind blowing out of the Northeast. Today's ties include a low of 0.5 at 12PM, rising to a high of 3.2 at 05:59PM. If you would like further information on the Oceli Lifeguard service, please dial (760) 435-4018. Thank you, and have a safe day. No one is available to take your call. Thank you for calling. Goodbye.",
     "source_phone": "+17604354020",
     "transcription_provider": "Deepgram nova-3",
     "reported_date_year_inferred": true
   },
   {
     "location": "Del Mar",
-    "captured_at": "2026-12-18T20:39:09.000Z",
+    "captured_at": "2026-12-19T19:54:09.000Z",
     "reported_date": "2026-12-16",
     "surf_ft": [
       1,
       3
     ],
-    "transcript": "Good morning. This is the Delmar Beach and Surf Report for Wednesday, December 16, 08:45AM. Skies are clear. Visibility, 10 miles. Air temperature high today is 73 degrees. Water temperature is 70 degrees. Wind speed, three knots out of the East. Surf height is one to three feet, their form with sixteen second intervals, 244 degrees out of Southwest. Today's high tide is at 01:11PM, three and a half feet. The low is 08:13PM, one foot. Rip current strength is weak to moderate. For any questions, please contact the Del Mar lifeguards and always swim in front of an open lifeguard tower. Have a nice day. The voice messaging service has not detected a message. Please start recording your message after the tone. The voice messaging service has not detected a message. Please start recording your message after the tone. This operation cannot be completed at this time. Please hang up and try again later.",
+    "transcript": "Good morning. This is the Del Mar Beach and Surf Report for Wednesday, December 16, 08:45AM. Skies are clear. Visibility, 10 miles. Air temperature high today is 73 degrees. Water temperature is 70 degrees. Wind speed, three knots out of the East. Surf height is one to three feet. Their form with sixteen second intervals, 244 degrees out of Southwest. Today's high tide is at 01:11PM, three and a half feet. The low is 08:13PM, one foot. Rip current strength is weak to moderate. For any questions, please contact the Del Mar lifeguards and always swim in front of an open lifeguard tower. Have a nice day. The voice messaging service has not detected a message. Please start recording your message after the tone. The voice messaging service has not detected a message. Please start recording your message after the tone. This operation cannot be completed at this time. Please hang up and try again later.",
     "source_phone": "+18582598208",
     "transcription_provider": "Deepgram nova-3",
     "reported_date_year_inferred": true
