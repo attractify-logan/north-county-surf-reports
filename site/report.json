@@ -1,26 +1,26 @@
 [
   {
     "location": "Oceanside",
-    "captured_at": "2026-12-23T21:24:41.000Z",
-    "reported_date": "2026-12-23",
+    "captured_at": "2026-12-24T21:21:47.000Z",
+    "reported_date": "2026-12-24",
     "surf_ft": [
-      2,
-      3
+      1,
+      2
     ],
-    "transcript": "Hello, and thank you for calling the information line for the lifeguard division for the city of Oceanside. Please choose from the following options for our weather and surf report, please press 1. Good morning. The following Oceanside Surf report was recorded on Wednesday, December 23 at 07:49AM. Under clear skies, there is a two to three foot west swell with fair shape. Water temperature is around 69.4 degrees. There is currently a seven mile per hour wind blowing out of the Northeast. Today's tides include a high of 7.0 at 07:36AM, falling to a low of negative 1.8 at 03:02PM. If you would like any further information about lifeguard service, please dial (760) 435-4018. Thank you, and have a safe day. No one is available to take your call. Thank you for calling. Goodbye.",
+    "transcript": "Hello, and thank you for calling the information line for the lifeguard division for the city of Oceanside. Please choose from the following options for our weather and surf report, please press 1. Good morning. The Falling Oceanside surf report was recorded on Thursday, December 24 at 8AM. Under clear skies, there is a one to two foot swell from the west with fair shape. Water temperature is 69 degrees. There is a seven mile an hour wind blowing out of the Northeast. Today's tides include a high tide of 7.1 feet at 08:23AM, falling to a low of negative 1.9 feet at 03:47PM. If you like further information on the Oosted Lifecard service, please dial 435-4018. Thank you, and have a safe day. No one is available to take your call. Thank you for calling. Goodbye.",
     "source_phone": "+17604354020",
     "transcription_provider": "Deepgram nova-3",
     "reported_date_year_inferred": true
   },
   {
     "location": "Del Mar",
-    "captured_at": "2026-12-23T21:24:41.000Z",
+    "captured_at": "2026-12-24T21:21:47.000Z",
     "reported_date": null,
     "surf_ft": [
       2,
       3
     ],
-    "transcript": "Good morning. This is the Delmar Beach in surf report for Wednesday, 12/23/2026. 08:58AM. Skies are clear. Visibility is 10 miles. Air temperature, 65. Sea temperature, 69. Wind, seven knots out of the Southwest. Surf height, two to three feet in Fairform at nine seconds out of the West Northwest. High tide is at 09:38PM, 3.7 feet, and the afternoon low tide at 03:02PM, negative 1.8 feet. Rip current strength is moderate. For any questions, please contact the Delmar lifeguards, and always swim next to an open lifeguard tower. Have a nice day. The voice messaging service has not detected a message. Please start recording your message after the tone. The voice messaging service has not detected a message. Please start recording your message after the tone. This operation cannot be completed at this time. Please hang up and try again later.",
+    "transcript": "Good morning. This is the Delmar Beach in surf report for Wednesday, 12/23/2026. 08:58AM. Skies are clear. Visibility is 10 miles. Air temperature, 65. Sea temperature, 69. Wind, seven knots out of the Southwest. Surf height, two to three feet in Fairform at nine seconds out of the West Northwest. High tide is at 09:38PM, 3.7 feet, And the afternoon low tide at 03:02PM, negative 1.8 feet. Her current strength is moderate. For any questions, please contact the Delmar lifeguards, and always swim next to an open lifeguard tower. Have a nice day. The voice messaging service has not detected a message. Please start recording your message after the tone. The voice messaging service has not detected a message. Please start recording your message after the tone. This operation cannot be completed at this time. Please hang up and try again later.",
     "source_phone": "+18582598208",
     "transcription_provider": "Deepgram nova-3",
     "reported_date_year_inferred": false
