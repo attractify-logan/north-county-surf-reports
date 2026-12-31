@@ -1,13 +1,13 @@
 [
   {
     "location": "Oceanside",
-    "captured_at": "2026-12-31T00:04:31.000Z",
-    "reported_date": "2026-12-30",
+    "captured_at": "2026-12-31T21:59:24.000Z",
+    "reported_date": "2026-12-31",
     "surf_ft": [
-      3,
-      4
+      5,
+      8
     ],
-    "transcript": "Hello, and thank you for calling the information line for the lifeguard division for the city of Oceanside. Please choose from the following options for our weather and surf report. Please press 1. Good morning. The following Oceanside Surf report was recorded on Wednesday, December 30 at 8AM. Under rainy skies, there is a three to four foot swell from the west with poor shape. Water temperature is 69 degrees. There is a $7 wind blowing out of the Southeast. Today's tides include a low 1.7 feet at 9AM, rising to a high of 3.4 feet at 02:24PM. If you like further information on the Oceanside Life Care service, please dial 435-4018. Thank you, and have a safe day. No one is available to take your call. Thank you for calling. Goodbye.",
+    "transcript": "Hello, and thank you for calling the information line for the lifeguard division for the city of Oceanside. Please choose from the following options for our weather and surf report. Please press 1. Good morning. The following Oceanside Surf report was recorded on Thursday, December 31 at 9AM. Under rainy skies, there's a five to eight foot swell with porta, very poor shape. Water temperature is 69 degrees. There is a 15 mile an hour wind blowing out of the south. Today's tides include a low of 1.3 at 10:35AM with minimal change rising to a 2.9 at 04:13PM. If you'd like further information on the Oceanside Lifeguard service, please dial 435-4018. Thank you, have a safe day. No one is available to take your call. Thank you for calling. Goodbye.",
     "source_phone": "+17604354020",
     "transcription_provider": "Deepgram nova-3",
     "reported_date_year_inferred": true
