@@ -1,16 +1,16 @@
 [
   {
     "location": "Oceanside",
-    "captured_at": "2026-12-31T21:59:24.000Z",
-    "reported_date": "2026-12-31",
+    "captured_at": "2027-01-01T22:21:39.000Z",
+    "reported_date": null,
     "surf_ft": [
-      5,
-      8
+      8,
+      10
     ],
-    "transcript": "Hello, and thank you for calling the information line for the lifeguard division for the city of Oceanside. Please choose from the following options for our weather and surf report. Please press 1. Good morning. The following Oceanside Surf report was recorded on Thursday, December 31 at 9AM. Under rainy skies, there's a five to eight foot swell with porta, very poor shape. Water temperature is 69 degrees. There is a 15 mile an hour wind blowing out of the south. Today's tides include a low of 1.3 at 10:35AM with minimal change rising to a 2.9 at 04:13PM. If you'd like further information on the Oceanside Lifeguard service, please dial 435-4018. Thank you, have a safe day. No one is available to take your call. Thank you for calling. Goodbye.",
+    "transcript": "Hello, and thank you for calling the information line for the lifeguard division for the city of Oceanside. Please choose from the following options for our weather and surf report, please press 1. Good morning. The following Oceanside Surf Report was recorded on Friday, 01/01/2027 at 8AM. Under rainy skies, there is a eight to 10 foot west swell with poor shape. Water temperature is 66 degrees. There is a 19 mile per hour wind blowing out of the South Southeast. Today's tides include a low of point six feet at 11:45AM, rising to a high of three feet at 05:52PM. If you have would like to know any further information on the Oceanwide Lifeguard service, please dial (760) 435-4018. Thank you, and have a safe day. No one is available to take your call. Thank you for calling. Goodbye.",
     "source_phone": "+17604354020",
     "transcription_provider": "Deepgram nova-3",
-    "reported_date_year_inferred": true
+    "reported_date_year_inferred": false
   },
   {
     "location": "Del Mar",
